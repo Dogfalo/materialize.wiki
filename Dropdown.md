@@ -3,7 +3,7 @@ The official dropdown documentation is at http://materializecss.com/dropdown.htm
 ## Borders/Dividers
 The default dropdown does not include a visual separator between the options. But, by including an empty `li` element with the class of `divider`, you can achieve that.
 
-```
+```html
 <ul id="dropdown1" class="dropdown-content">
   <li><a href="#!">one</a></li>
   <li><a href="#!">two</a></li>
