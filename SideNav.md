@@ -1,6 +1,6 @@
 The official dropdown documentation is at http://materializecss.com/side-nav.html and below are some tips.
 
-## Getting fixed sidenav not to cover main content
+## Getting fixed sidenav to not cover main content
 
 SideNav can be set to start open on a desktop display by giving it the `fixed` class. However, this can result in the sidenav covering your main content.
 
