@@ -6,7 +6,7 @@ SideNav can be set to start open on a desktop display by giving it the `fixed` c
 
 In that case, giving an appropriate `padding-left` to your main content solves the problem. In the case of materialize [home page](http://materializecss.com/), the following rules are provided:
 
-```
+```css
 header, main, footer {
   padding-left: 240px; }
 
