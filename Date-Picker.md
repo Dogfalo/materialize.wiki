@@ -5,7 +5,7 @@ This component is a modified version of [pickdate.js](http://amsul.ca/pickadate.
 ## Translating the date picker
 To translate the text items on the date picker, just pass in a settings object, containing the translations, into your initialization. Below is a complete example.
 
-```
+```javascript
 $('.datepicker').pickadate({
   labelMonthNext: 'Next month',
   labelMonthPrev: 'Previous month',
