@@ -3,7 +3,7 @@ The official datepicker documentation is located within the forms page at http:/
 This component is a modified version of [pickdate.js](http://amsul.ca/pickadate.js/) but essentially most, if not all, of the original documentation applies.
 
 ## Translating the date picker
-To translate the text items on the date picker, just pass in a settings object containing the translations. Below is a complete example.
+To translate the text items on the date picker, just pass in a settings object, containing the translations, into your initialization. Below is a complete example.
 
 ```
 $('.datepicker').pickadate({
