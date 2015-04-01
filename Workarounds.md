@@ -9,3 +9,5 @@ setting active class in backbone onShow event
 `$(this).siblings('label, i').addClass('active');`
 `}`
 `});`
+
+by :borodaalex
