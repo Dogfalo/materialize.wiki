@@ -1,6 +1,10 @@
 Backbone.js
 
-Regarding issue I've posted yesterday we added workaround with
+q: We have a problem with setting value to materialize input on page loading. We use backbone as js mvc framework.
+And found out that materialize adds active class for input with value on document.ready
+But we set value to input not in document.ready as it's done inside materialize.js
+
+a: Regarding issue I've posted yesterday we added workaround with
 setting active class in backbone onShow event
 `input_selector = 'input[type=text], input[type=password], input[type=email], input[type=url], input[type=tel], ' +`
 `'input[type=number], input[type=search], textarea, .datepicker';`
