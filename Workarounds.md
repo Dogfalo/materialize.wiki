@@ -6,19 +6,19 @@ But we set value to input not in document.ready as it's done inside materialize.
 
 a: Regarding issue I've posted yesterday we added workaround with
 setting active class in backbone onShow event
-`input_selector = 'input[type=text], input[type=password], input[type=email], input[type=url], input[type=tel], ' +`
-`'input[type=number], input[type=search], textarea, .datepicker';`
-`rootEl.find(input_selector).each(function(index, element) {`
-`if (element.value.length) {`
-`$(this).siblings('label, i').addClass('active');`
-`}`
-`});`
+````input_selector = 'input[type=text], input[type=password], input[type=email], input[type=url], input[type=tel], ' +````
+````'input[type=number], input[type=search], textarea, .datepicker';````
+````rootEl.find(input_selector).each(function(index, element) {````
+````if (element.value.length) {````
+````$(this).siblings('label, i').addClass('active');````
+````}````
+````});````
 
 by :borodaalex
 
 center pagination:
 
-`.flex-center {`
+    `.flex-center {`
     `display: -webkit-box;      /* OLD - iOS 6-, Safari 3.1-6 */`
     `display: -moz-box;         /* OLD - Firefox 19- (buggy but mostly works) */`
     `display: -ms-flexbox;      /* TWEENER - IE 10 */`
