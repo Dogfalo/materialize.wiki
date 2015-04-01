@@ -11,3 +11,19 @@ setting active class in backbone onShow event
 `});`
 
 by :borodaalex
+
+center pagination:
+
+`.flex-center {`
+    `display: -webkit-box;      /* OLD - iOS 6-, Safari 3.1-6 */`
+    `display: -moz-box;         /* OLD - Firefox 19- (buggy but mostly works) */`
+    `display: -ms-flexbox;      /* TWEENER - IE 10 */`
+    `display: -webkit-flex;     /* NEW - Chrome */`
+    `display: flex;             /* NEW, Spec - Opera 12.1, Firefox 20+ */`
+    `align-items: center;`
+    `-webkit-align-items: center; /* Safari 7.0+ */`
+    `justify-content: center;`
+    `-webkit-justify-content: center; /* Safari 6.1+ */`
+`}`
+
+by: natham and iHits
