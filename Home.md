@@ -1,4 +1,4 @@
-#Welcome to the Materialize wiki!
+# Welcome to the Materialize wiki!
 
 Materialize is a CSS Framework based on material design. The official web site is located at <http://materializecss.com>
 
