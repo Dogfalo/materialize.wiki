@@ -4,4 +4,5 @@ There are a few community-made plugins for you to extend Materialize. Keep in mi
 - [Materialize ClockPicker](https://github.com/chingyawhao/materialize-clockpicker)
 - [RTL version of materializecss](https://github.com/MahdiMajidzadeh/materialize-rtl)
 - [Materialize better autocomplete](https://github.com/icefox0801/materialize-autocomplete)
+- [Materialize ajax autocomplete](https://github.com/dellert/autocompleteajax)
 - [Materialize-notify](https://github.com/19peaches/materialize-notify)
