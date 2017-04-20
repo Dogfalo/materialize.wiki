@@ -6,3 +6,5 @@ There are a few community-made plugins for you to extend Materialize. Keep in mi
 - [Materialize better autocomplete](https://github.com/icefox0801/materialize-autocomplete)
 - [Materialize ajax autocomplete](https://github.com/dellert/autocompleteajax)
 - [Materialize-notify](https://github.com/19peaches/materialize-notify)
+- [Bottom Navigation tabs](https://github.com/jossiwolf/js_bottom_tabs)
+
