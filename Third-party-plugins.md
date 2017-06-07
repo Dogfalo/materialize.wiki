@@ -8,3 +8,5 @@ There are a few community-made plugins for you to extend Materialize. Keep in mi
 - [Materialize-notify](https://github.com/19peaches/materialize-notify)
 - [Bottom Navigation tabs](https://github.com/jossiwolf/js_bottom_tabs)
 - [Materialize notify](https://github.com/19peaches/materialize-notify)
+- [Materialize webpack loader](https://github.com/zevran/materialize-loader)
+- [Materialize Social buttons](https://github.com/TerryMooreII/materialize-social)
