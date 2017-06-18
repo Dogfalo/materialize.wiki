@@ -1,5 +1,5 @@
 # Thrid party plugins
-There are a few community-made plugins for you to extend Materialize. Keep in mind these are untested and may be out-of-date. If there are issues regarding these plugins, please create issues at the associated repo.
+There are a few community-made plugins for you to which extend Materialize. Keep in mind that these are untested and may be out-of-date. If there are issues regarding these plugins, please create issues at the associated repositories.
 - [Materialize Stepper](https://github.com/Kinark/Materialize-stepper)
 - [Materialize ClockPicker](https://github.com/chingyawhao/materialize-clockpicker)
 - [RTL version of materializecss](https://github.com/MahdiMajidzadeh/materialize-rtl)
