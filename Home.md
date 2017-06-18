@@ -12,7 +12,7 @@ Please try to keep the wiki structured similar to the following and edit this pa
   + ...
 + Components
   + ...
-+ Javascript
++ JavaScript
   + [[Dropdown]]
   + [[SideNav]]
   + [[Date Picker|Date-Picker]]
