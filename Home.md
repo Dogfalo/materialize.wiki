@@ -11,6 +11,7 @@ Please try to keep the wiki structured similar to the following and edit this pa
 + CSS
   + ...
 + Components
+  + [[Responsive Grids|Responsive-Grids]]
   + ...
 + JavaScript
   + [[Dropdown]]
