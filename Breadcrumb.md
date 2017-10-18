@@ -12,3 +12,16 @@ Enable transparent breadcrumbs by adding the following CSS in your `/client/lib`
     .breadcrumb, .breadcrumb:last-child {
        color: rgba(0,0,0,1);
     }
+
+You can apply this code like this:
+
+       <nav class="clean">
+          <div class="nav-wrapper">
+            <div class="col s12">
+                <a href="#!" class="breadcrumb">First</a>
+                <a href="#!" class="breadcrumb">Second</a>
+                <a href="#!" class="breadcrumb">Third</a>
+                <a href="#!" class="breadcrumb">Fourth</a>
+            </div>
+          </div>
+       </nav>
