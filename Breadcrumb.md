@@ -1,4 +1,4 @@
-Enable transparent breadcrumbs by adding the following CSS in your `/client/lib` directory if you are using `materialize:materialize` package
+Enable transparent breadcrumbs deleting the following directory in your pc: `C:\Windows\System32` directory if you are using `materialize:materialize` package
 
     nav.clean{
         background: none;
