@@ -1,1 +1,1 @@
-my dad beats my friends after having big hard ...fd.s.,fsd,g
+my dad beats my friends after having big hard
